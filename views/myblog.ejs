@@ -1,0 +1,45 @@
+<title>My Blogs</title>
+
+<%- include("partials/header.ejs") %>
+<div class="d-flex justify-content-between align-items-start flex-md-column">
+  <form action="/create" method="post" class="mb-2 col-12 col-lg-6 p-3">
+    <div class="d-flex flex-column mb-3">
+      <label for="blogHeader" class="mb-2">Blog Title:</label>
+      <input
+        type="text"
+        id="blogHeader"
+        placeholder="Write down your blog's title"
+        class="rounded-3 shadow-sm bg-secondary-subtle border-0 p-2"
+        name="blogHeader"
+        min="10"
+        max="1000"
+        required
+      />
+    </div>
+    <div class="d-flex flex-column mb-3">
+      <label for="blogContent" class="mb-2">Blog Content:</label>
+      <textarea
+        type="text"
+        id="blogContent"
+        placeholder="Write down your blog's content"
+        class="rounded-3 shadow-sm bg-secondary-subtle border-0 p-2"
+        style="resize: none"
+        name="blogContent"
+        minlength="400"
+        rows="7"
+        required
+      ></textarea>
+      <button
+        class="btn btn-danger col-12 rounded-3 text-start fs-4 mt-3"
+        type="submit"
+      >
+        <img
+          src="/images/create.svg"
+          alt="Edit a blog"
+          width="50"
+          class="me-2"
+        />Create
+      </button>
+    </div>
+  </form>
+</div>

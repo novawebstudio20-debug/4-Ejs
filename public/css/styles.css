@@ -1,0 +1,10 @@
+.blogCard {
+  transition: 200ms;
+}
+.blogCard:hover {
+  transform: scale(1.06);
+}
+input.editBlog[type="radio"] {
+  width: 25px; /* Adjust the value to your desired size */
+  height: 25px; /* Adjust the value to your desired size */
+}
